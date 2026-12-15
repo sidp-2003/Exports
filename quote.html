@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ocean Empire | Request a Quote</title>
+<meta name="description" content="Request a banana leaf quote. Tell us the cut, size, quantity and destination.">
+<meta property="og:title" content="Ocean Empire | Request a Quote">
+<meta property="og:description" content="Request a banana leaf quote. Tell us the cut, size, quantity and destination.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#e9e3d6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23e9e3d6'/%3E%3Crect x='5' y='9' width='22' height='14' rx='2' fill='none' stroke='%230d0d12' stroke-width='2.4'/%3E%3Cpath d='M10 11v10M14 11v10M18 11v10M22 11v10' stroke='%230d0d12' stroke-width='1.8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/forms.css">
+<link rel="stylesheet" href="css/components/nav.css">
+<link rel="stylesheet" href="css/components/quote.css">
+<link rel="stylesheet" href="css/components/footer.css">
+<link rel="stylesheet" href="css/components/pages.css">
+</head>
+<body>
+<header class="nav" id="nav">
+  <a class="brand" href="index.html"><i></i><span data-site="brand">Ocean Empire</span></a>
+  <nav class="nav-links" id="navLinks" aria-label="Main">
+    <a href="index.html">Home</a><a href="about.html">About Us</a><a href="banana-leaves.html">Banana Leaves</a><a href="sourcing-quality.html">Sourcing &amp; Quality</a><a href="packaging-logistics.html">Packaging &amp; Logistics</a><a href="certifications.html">Certifications</a><a href="contact.html">Contact Us</a>
+  </nav>
+  <a class="btn btn-sm" href="quote.html" aria-current="page">Request a Quote</a>
+  <button class="nav-tog" id="navTog" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</header>
+
+<main>
+<section id="quote" class="s s-paper" style="padding-top:calc(60px + clamp(40px,6vw,80px))">
+  <div class="wrap quote">
+    <div class="q-aside">
+      <h1 class="h2 disp">Request <span class="g">a quote.</span></h1>
+      <p class="lead">Four short steps. There is no charge and no commitment.</p>
+      <ul>
+        <li><svg data-i="usd"></svg><div><b>An itemised quote</b>Leaves, packing and freight on separate lines.</div></li>
+        <li><svg data-i="route"></svg><div><b>The right route</b>Air or sea, based on your destination, volume and date.</div></li>
+        <li><svg data-i="doc"></svg><div><b>A document checklist</b>The papers we can supply, and any you need to arrange.</div></li>
+        <li><svg data-i="clock"></svg><div><b>A fast reply</b>We reply within <span data-site="replyTime">one business day</span>.</div></li>
+      </ul>
+      <p class="q-direct">Prefer to talk? <a data-href="wa" href="#">Chat on WhatsApp</a> or call <a data-href="tel" href="#"><span data-site="phone"></span></a>.</p>
+    </div>
+
+    <div class="q-card" id="qCard">
+      <ol class="q-prog" id="qProg"><li class="on">Leaves</li><li>Extras</li><li>Contact</li><li>Review</li></ol>
+
+      <form id="qForm" novalidate>
+        <!-- step 1 -->
+        <div class="q-step">
+          <h3 class="disp">Your leaves</h3>
+          <p class="sub">What do you need, and where should it go?</p>
+          <div class="grid2">
+            <fieldset class="f full"><legend>Leaf cut</legend>
+              <div class="opts">
+                <label class="opt"><input type="radio" name="product" value="Whole leaves" data-cut="whole" required><span>Whole<small>With midrib</small></span></label>
+                <label class="opt"><input type="radio" name="product" value="Cut sheets" data-cut="sheets"><span>Sheets<small>Cut to size</small></span></label>
+                <label class="opt"><input type="radio" name="product" value="Rounds" data-cut="rounds"><span>Rounds<small>Circles</small></span></label>
+                <label class="opt"><input type="radio" name="product" value="Not sure – please advise"><span>Not sure<small>Advise me</small></span></label>
+              </div></fieldset>
+            <div class="f full"><label for="q-size">Size <small>(optional)</small></label><input id="q-size" name="size" maxlength="80" placeholder="e.g. 30 × 40 cm, or 25 cm across"></div>
+            <div class="f full"><label for="q-qty">Approximate quantity</label>
+              <div class="qty"><input id="q-qty" name="qty" type="number" min="0.01" step="any" required inputmode="decimal" placeholder="e.g. 500">
+                <select name="unit" aria-label="Unit"><option>leaves / pieces</option><option>kg</option><option>bundles</option><option>cartons</option><option>pallets</option><option>containers</option></select></div></div>
+            <fieldset class="f full"><legend>Shipping mode</legend>
+              <div class="opts">
+                <label class="opt"><input type="radio" name="mode" value="Air" required><span>Air<small>Fastest</small></span></label>
+                <label class="opt"><input type="radio" name="mode" value="Sea – refrigerated container"><span>Sea<small>Larger orders</small></span></label>
+                <label class="opt"><input type="radio" name="mode" value="Not sure – please advise"><span>Not sure<small>Advise me</small></span></label>
+              </div></fieldset>
+            <div class="f"><label for="q-repeat">Order type</label><select id="q-repeat" name="repeat"><option>One-off order</option><option>Regular supply</option></select></div>
+            <div class="f"><label for="q-dest">Destination country</label><input id="q-dest" name="destCountry" list="countries" required maxlength="60" placeholder="e.g. United Arab Emirates"><datalist id="countries"></datalist></div>
+            <div class="f"><label for="q-port">Port, airport or city <small>(optional)</small></label><input id="q-port" name="destPort" maxlength="80" placeholder="e.g. Dubai"></div>
+            <div class="f"><label for="q-ready">Needed by <small>(optional)</small></label><input id="q-ready" name="ready" type="date"></div>
+            <div class="f full"><label for="q-inco">Price basis / Incoterm</label>
+              <select id="q-inco" name="incoterm"><option value="Not sure – please advise">Not sure, please advise</option><option value="EXW">EXW: I collect from you</option><option value="FOB / FCA">FOB / FCA: to the port or airport in India</option><option value="CIF / CIP">CIF / CIP: to my port or airport, insured</option><option value="DAP">DAP: to my address, duties unpaid</option></select></div>
+          </div>
+        </div>
+
+        <!-- step 2 -->
+        <div class="q-step" hidden>
+          <h3 class="disp">Anything extra?</h3>
+          <p class="sub">Tick what applies, or skip this step.</p>
+          <div class="opts two">
+                <label class="opt"><input type="checkbox" name="services" value="Sample first"><span>Sample first<small>Before the full order</small></span></label>
+                <label class="opt"><input type="checkbox" name="services" value="Photos before dispatch"><span>Photos before dispatch<small>Of the packed leaves</small></span></label>
+                <label class="opt"><input type="checkbox" name="services" value="Plant health certificate"><span>Plant health certificate<small>If your country requires one</small></span></label>
+                <label class="opt"><input type="checkbox" name="services" value="Certificate of origin"><span>Certificate of origin<small>For customs or your records</small></span></label>
+                <label class="opt"><input type="checkbox" name="services" value="Retail packs"><span>Retail packs<small>Smaller packs inside the carton</small></span></label>
+                <label class="opt"><input type="checkbox" name="services" value="My own labels"><span>My own labels<small>Your brand on the packs</small></span></label>
+          </div>
+          <div class="f full" style="margin-top:18px"><label for="q-notes">Anything else we should know? <small>(optional)</small></label><textarea id="q-notes" name="notes" maxlength="1000" placeholder="Leaves per bundle, carton size, import permit details…"></textarea></div>
+        </div>
+
+        <!-- step 3 -->
+        <div class="q-step" hidden>
+          <h3 class="disp">Your details</h3>
+          <p class="sub">So we can send you the quote.</p>
+          <div class="grid2">
+            <div class="f"><label for="q-name">Your name</label><input id="q-name" name="name" required maxlength="80" autocomplete="name"></div>
+            <div class="f"><label for="q-company">Company</label><input id="q-company" name="company" required maxlength="100" autocomplete="organization"></div>
+            <div class="f"><label for="q-email">Email</label><input id="q-email" name="email" type="email" required maxlength="120" autocomplete="email" placeholder="you@company.com"></div>
+            <div class="f"><label for="q-phone">Phone / WhatsApp</label><input id="q-phone" name="phone" type="tel" required pattern="[0-9 +\-\(\)]{7,20}" title="Phone number with country code, e.g. +44 20 7946 0000" autocomplete="tel" placeholder="With country code"></div>
+            <fieldset class="f full"><legend>Best way to reach you</legend>
+              <div class="opts">
+                <label class="opt"><input type="radio" name="prefer" value="WhatsApp" checked><span>WhatsApp</span></label>
+                <label class="opt"><input type="radio" name="prefer" value="Email"><span>Email</span></label>
+                <label class="opt"><input type="radio" name="prefer" value="Phone call"><span>Phone call</span></label>
+              </div></fieldset>
+          </div>
+        </div>
+
+        <!-- step 4 -->
+        <div class="q-step" hidden>
+          <h3 class="disp">Review your request</h3>
+          <p class="sub">Check everything looks right, then submit.</p>
+          <div id="qReview"></div>
+        </div>
+
+        <div class="q-nav">
+          <button type="button" class="btn btn-ghost" id="qBack" hidden>&larr; Back</button>
+          <button type="button" class="btn push" id="qNext">Continue &rarr;</button>
+          <button type="submit" class="btn push" id="qSubmit" hidden>Submit request</button>
+        </div>
+      </form>
+
+      <div class="q-done" id="qDone" tabindex="-1" hidden>
+        <div class="tick"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+        <h3 class="disp" id="qDoneTitle">Request ready</h3>
+        <p id="qDoneMsg"></p>
+        <div class="ref" id="qRef"></div>
+        <div class="acts">
+          <a class="btn btn-wa" id="qWa" target="_blank" rel="noopener"><svg data-i="chat"></svg>Send on WhatsApp</a>
+          <a class="btn btn-ghost" id="qMail"><svg data-i="mail"></svg>Send by email</a>
+          <button type="button" class="btn btn-ghost" id="qCopy">Copy details</button>
+        </div>
+        <button type="button" class="link-btn again" id="qNew" style="margin-left:auto;margin-right:auto">Start a new request <span>&rarr;</span></button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <div><a class="brand" href="index.html"><i></i><span data-site="brand">Ocean Empire</span></a><p>Banana leaves, cut to order and packed for export.</p></div>
+      <div><h4>Pages</h4><a href="about.html">About Us</a><a href="banana-leaves.html">Banana Leaves</a><a href="sourcing-quality.html">Sourcing &amp; Quality</a><a href="packaging-logistics.html">Packaging &amp; Logistics</a><a href="certifications.html">Certifications</a><a href="contact.html">Contact Us</a><a href="quote.html">Request a Quote</a></div>
+      <div><h4>Get in touch</h4><a data-href="wa" href="#">WhatsApp</a><a data-href="mail" href="#"><span data-site="email"></span></a><a data-href="tel" href="#"><span data-site="phone"></span></a></div>
+    </div>
+    <div class="foot-bot"><span>© <span id="year"></span> <span data-site="brand">Ocean Empire</span>. All rights reserved.</span><a href="#nav" style="display:inline">Back to top ↑</a></div>
+  </div>
+</footer>
+
+<a class="fab" id="fab" data-href="wa" href="#" aria-label="Chat with us on WhatsApp"><svg data-i="chat"></svg></a>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- Business details and facts are edited in js/config.js. -->
+<script src="js/config.js"></script>
+<script src="js/content.js"></script>
+<script src="js/core.js"></script>
+<script src="js/components/nav.js"></script>
+<script src="js/components/quote.js"></script>
+<script src="js/components/effects.js"></script>
+</body>
+</html>
