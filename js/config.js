@@ -5,9 +5,9 @@
 "use strict";
 const SITE = {
   brand: 'Ocean Empire',
-  whatsapp: '910000000000',            // full international number, digits only (no +, spaces or dashes)
-  phone: '+91 00000 00000',
-  email: 'export@oceanempire.in',
+  whatsapp: '919156831399',            // full international number, digits only (no +, spaces or dashes)
+  phone: '+91 91568 31399',
+  email: 'exports@oceanempire.in',
   address: 'Pune, Maharashtra, India',
   hours: 'Mon–Sat, 9:00–19:00',
   replyTime: 'one business day',
