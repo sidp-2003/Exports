@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ocean Empire | Request a Quote</title>
-<meta name="description" content="Request a banana leaf quote. Tell us the cut, size, quantity and destination.">
+<meta name="description" content="Request a quote for Indian raisins. Tell us the product, grade, quantity, packaging and destination.">
 <meta property="og:title" content="Ocean Empire | Request a Quote">
-<meta property="og:description" content="Request a banana leaf quote. Tell us the cut, size, quantity and destination.">
+<meta property="og:description" content="Request a quote for Indian raisins. Tell us the product, grade, quantity, packaging and destination.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#e9e3d6">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23e9e3d6'/%3E%3Crect x='5' y='9' width='22' height='14' rx='2' fill='none' stroke='%230d0d12' stroke-width='2.4'/%3E%3Cpath d='M10 11v10M14 11v10M18 11v10M22 11v10' stroke='%230d0d12' stroke-width='1.8'/%3E%3C/svg%3E">
@@ -36,46 +36,48 @@
       <h1 class="h2 disp">Request <span class="g">a quote.</span></h1>
       <p class="lead">Four short steps. There is no charge and no commitment.</p>
       <ul>
-        <li><svg data-i="usd"></svg><div><b>An itemised quote</b>Leaves, packing and freight on separate lines.</div></li>
-        <li><svg data-i="route"></svg><div><b>The right route</b>Air or sea, based on your destination, volume and date.</div></li>
-        <li><svg data-i="doc"></svg><div><b>A document checklist</b>The papers we can supply, and any you need to arrange.</div></li>
+        <li><svg data-i="usd"></svg><div><b>A clear quotation</b>Discussed under FOB, CFR or CIF, based on your requirements.</div></li>
+        <li><svg data-i="route"></svg><div><b>The right shipment</b>Sea or air, LCL or FCL, based on your quantity and destination.</div></li>
+        <li><svg data-i="doc"></svg><div><b>Export documentation</b>Document requirements reviewed and confirmed for your shipment.</div></li>
         <li><svg data-i="clock"></svg><div><b>A fast reply</b>We reply within <span data-site="replyTime">one business day</span>.</div></li>
       </ul>
       <p class="q-direct">Prefer to talk? <a data-href="wa" href="#">Chat on WhatsApp</a> or call <a data-href="tel" href="#"><span data-site="phone"></span></a>.</p>
     </div>
 
     <div class="q-card" id="qCard">
-      <ol class="q-prog" id="qProg"><li class="on">Leaves</li><li>Extras</li><li>Contact</li><li>Review</li></ol>
+      <ol class="q-prog" id="qProg"><li class="on">Product</li><li>Extras</li><li>Contact</li><li>Review</li></ol>
 
       <form id="qForm" novalidate>
         <!-- step 1 -->
         <div class="q-step">
-          <h3 class="disp">Your leaves</h3>
+          <h3 class="disp">Your raisins</h3>
           <p class="sub">What do you need, and where should it go?</p>
           <div class="grid2">
-            <fieldset class="f full"><legend>Leaf cut</legend>
+            <fieldset class="f full"><legend>Product</legend>
               <div class="opts">
-                <label class="opt"><input type="radio" name="product" value="Whole leaves" data-cut="whole" required><span>Whole<small>With midrib</small></span></label>
-                <label class="opt"><input type="radio" name="product" value="Cut sheets" data-cut="sheets"><span>Sheets<small>Cut to size</small></span></label>
-                <label class="opt"><input type="radio" name="product" value="Rounds" data-cut="rounds"><span>Rounds<small>Circles</small></span></label>
-                <label class="opt"><input type="radio" name="product" value="Not sure – please advise"><span>Not sure<small>Advise me</small></span></label>
+                <label class="opt"><input type="radio" name="product" value="Golden Seedless Raisins" data-product="golden" required><span>Golden<small>Seedless</small></span></label>
+                <label class="opt"><input type="radio" name="product" value="Green Seedless Raisins" data-product="green"><span>Green<small>Seedless</small></span></label>
+                <label class="opt"><input type="radio" name="product" value="Black Seedless Raisins" data-product="black"><span>Black<small>Seedless</small></span></label>
+                <label class="opt"><input type="radio" name="product" value="Malayar Raisins" data-product="malayar"><span>Malayar<small>Raisins</small></span></label>
               </div></fieldset>
-            <div class="f full"><label for="q-size">Size <small>(optional)</small></label><input id="q-size" name="size" maxlength="80" placeholder="e.g. 30 × 40 cm, or 25 cm across"></div>
+            <div class="f full"><label for="q-size">Grade / specification <small>(optional)</small></label><input id="q-size" name="size" maxlength="120" placeholder="e.g. AA grade, colour, berry count"></div>
             <div class="f full"><label for="q-qty">Approximate quantity</label>
-              <div class="qty"><input id="q-qty" name="qty" type="number" min="0.01" step="any" required inputmode="decimal" placeholder="e.g. 500">
-                <select name="unit" aria-label="Unit"><option>leaves / pieces</option><option>kg</option><option>bundles</option><option>cartons</option><option>pallets</option><option>containers</option></select></div></div>
+              <div class="qty"><input id="q-qty" name="qty" type="number" min="0.01" step="any" required inputmode="decimal" placeholder="e.g. 1000">
+                <select name="unit" aria-label="Unit"><option>kg</option><option>metric tonnes</option><option>cartons</option><option>containers</option></select></div></div>
+            <div class="f full"><label for="q-pack">Packaging</label><select id="q-pack" name="packaging"><option>5 kg bulk cartons</option><option>10 kg bulk cartons</option><option>12.5 kg bulk cartons</option><option value="Not sure – please advise">Not sure, please advise</option></select></div>
             <fieldset class="f full"><legend>Shipping mode</legend>
               <div class="opts">
-                <label class="opt"><input type="radio" name="mode" value="Air" required><span>Air<small>Fastest</small></span></label>
-                <label class="opt"><input type="radio" name="mode" value="Sea – refrigerated container"><span>Sea<small>Larger orders</small></span></label>
+                <label class="opt"><input type="radio" name="mode" value="Sea – FCL" required><span>Sea · FCL<small>Full container</small></span></label>
+                <label class="opt"><input type="radio" name="mode" value="Sea – LCL"><span>Sea · LCL<small>Part container</small></span></label>
+                <label class="opt"><input type="radio" name="mode" value="Air"><span>Air<small>Air freight</small></span></label>
                 <label class="opt"><input type="radio" name="mode" value="Not sure – please advise"><span>Not sure<small>Advise me</small></span></label>
               </div></fieldset>
-            <div class="f"><label for="q-repeat">Order type</label><select id="q-repeat" name="repeat"><option>One-off order</option><option>Regular supply</option></select></div>
+            <div class="f"><label for="q-repeat">Order type</label><select id="q-repeat" name="repeat"><option>Commercial trial order</option><option>Long-term bulk supply</option><option>Sample only</option></select></div>
             <div class="f"><label for="q-dest">Destination country</label><input id="q-dest" name="destCountry" list="countries" required maxlength="60" placeholder="e.g. United Arab Emirates"><datalist id="countries"></datalist></div>
             <div class="f"><label for="q-port">Port, airport or city <small>(optional)</small></label><input id="q-port" name="destPort" maxlength="80" placeholder="e.g. Dubai"></div>
             <div class="f"><label for="q-ready">Needed by <small>(optional)</small></label><input id="q-ready" name="ready" type="date"></div>
             <div class="f full"><label for="q-inco">Price basis / Incoterm</label>
-              <select id="q-inco" name="incoterm"><option value="Not sure – please advise">Not sure, please advise</option><option value="EXW">EXW: I collect from you</option><option value="FOB / FCA">FOB / FCA: to the port or airport in India</option><option value="CIF / CIP">CIF / CIP: to my port or airport, insured</option><option value="DAP">DAP: to my address, duties unpaid</option></select></div>
+              <select id="q-inco" name="incoterm"><option value="Not sure – please advise">Not sure, please advise</option><option value="FOB">FOB: loaded at the port in India</option><option value="CFR">CFR: to my port, freight paid</option><option value="CIF">CIF: to my port, freight and insurance paid</option></select></div>
           </div>
         </div>
 
@@ -85,13 +87,13 @@
           <p class="sub">Tick what applies, or skip this step.</p>
           <div class="opts two">
                 <label class="opt"><input type="checkbox" name="services" value="Sample first"><span>Sample first<small>Before the full order</small></span></label>
-                <label class="opt"><input type="checkbox" name="services" value="Photos before dispatch"><span>Photos before dispatch<small>Of the packed leaves</small></span></label>
-                <label class="opt"><input type="checkbox" name="services" value="Plant health certificate"><span>Plant health certificate<small>If your country requires one</small></span></label>
+                <label class="opt"><input type="checkbox" name="services" value="Certificate of Analysis"><span>Certificate of Analysis<small>Laboratory report, as agreed</small></span></label>
+                <label class="opt"><input type="checkbox" name="services" value="Phytosanitary certificate"><span>Phytosanitary certificate<small>Where applicable</small></span></label>
                 <label class="opt"><input type="checkbox" name="services" value="Certificate of origin"><span>Certificate of origin<small>For customs or your records</small></span></label>
-                <label class="opt"><input type="checkbox" name="services" value="Retail packs"><span>Retail packs<small>Smaller packs inside the carton</small></span></label>
-                <label class="opt"><input type="checkbox" name="services" value="My own labels"><span>My own labels<small>Your brand on the packs</small></span></label>
+                <label class="opt"><input type="checkbox" name="services" value="Buyer-specific labelling"><span>Buyer-specific labelling<small>Custom carton markings</small></span></label>
+                <label class="opt"><input type="checkbox" name="services" value="Palletised shipment"><span>Palletised shipment<small>Where required</small></span></label>
           </div>
-          <div class="f full" style="margin-top:18px"><label for="q-notes">Anything else we should know? <small>(optional)</small></label><textarea id="q-notes" name="notes" maxlength="1000" placeholder="Leaves per bundle, carton size, import permit details…"></textarea></div>
+          <div class="f full" style="margin-top:18px"><label for="q-notes">Anything else we should know? <small>(optional)</small></label><textarea id="q-notes" name="notes" maxlength="1000" placeholder="Grade, moisture, packaging, labelling or document requirements…"></textarea></div>
         </div>
 
         <!-- step 3 -->
@@ -155,7 +157,6 @@
   </div>
 </footer>
 
-<a class="fab" id="fab" data-href="wa" href="#" aria-label="Chat with us on WhatsApp"><svg data-i="chat"></svg></a>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <!-- Business details and facts are edited in js/config.js. -->
@@ -163,7 +164,7 @@
 <script src="js/content.js"></script>
 <script src="js/core.js"></script>
 <script src="js/components/nav.js"></script>
-<script src="js/components/quote.js?v=2"></script>
-<script src="js/components/effects.js"></script>
+<script src="js/components/quote.js?v=3"></script>
+<script src="js/components/effects.js?v=2"></script>
 </body>
 </html>

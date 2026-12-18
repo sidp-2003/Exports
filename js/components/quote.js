@@ -1,4 +1,4 @@
-/* Quote form: 4-step wizard (leaves, extras, contact, review) with validation.
+/* Quote form: 4-step wizard (product, extras, contact, review) with validation.
    On submit it shows a reference number and WhatsApp / email / copy buttons with the full request,
    and also posts it to SITE.formEndpoint when one is set. */
 (function () {
@@ -14,7 +14,7 @@
 
   // review screen + message layout: [heading, step index, [[field, label], ...]]
   const GROUPS = [
-    ['Leaves', 0, [['product','Leaf cut'],['size','Size'],['qty','Quantity'],['repeat','Order type'],['mode','Shipping mode'],['dest','Deliver to'],['ready','Needed by'],['incoterm','Price basis']]],
+    ['Product', 0, [['product','Product'],['size','Grade / specification'],['qty','Quantity'],['packaging','Packaging'],['repeat','Order type'],['mode','Shipping mode'],['dest','Deliver to'],['ready','Needed by'],['incoterm','Price basis']]],
     ['Extras', 1, [['services','Extras'],['notes','Notes']]],
     ['Contact',  2, [['name','Name'],['company','Company'],['email','Email'],['phone','Phone / WhatsApp'],['prefer','Reach me by']]]
   ];
@@ -43,7 +43,7 @@
   function collect() {
     const fd = new FormData(form), g = k => (fd.get(k) || '').toString().trim(), ready = g('ready');
     return {
-      product: g('product'), qty: `${g('qty')} ${g('unit')}`, size: g('size'), repeat: g('repeat'), mode: g('mode'),
+      product: g('product'), packaging: g('packaging'), qty: `${g('qty')} ${g('unit')}`, size: g('size'), repeat: g('repeat'), mode: g('mode'),
       dest: [g('destPort'), g('destCountry')].filter(Boolean).join(', '),
       ready: ready ? new Date(ready + 'T00:00').toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' }) : '',
       incoterm: g('incoterm'), services: fd.getAll('services').join(', '), notes: g('notes'),
@@ -58,7 +58,7 @@
         <dl>${rows.map(([k, l]) => `<dt>${l}</dt><dd>${d[k] ? esc(d[k]) : '—'}</dd>`).join('')}</dl></section>`).join('');
   }
 
-  const summary = (d, ref) => [`Banana leaf quote request — ${ref}`, '', ...GROUPS.flatMap(([title, , rows]) => {
+  const summary = (d, ref) => [`Raisin quote request — ${ref}`, '', ...GROUPS.flatMap(([title, , rows]) => {
     const r = rows.filter(([k]) => d[k]);
     return r.length ? [title.toUpperCase(), ...r.map(([k, l]) => `${l}: ${d[k]}`), ''] : [];
   })].join('\n').trim();
@@ -73,7 +73,7 @@
     try {
       const r = await fetch(SITE.formEndpoint, {
         method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify({ reference: ref, ...d, _subject: `Banana leaf quote request ${ref}`, _replyto: d.email })
+        body: JSON.stringify({ reference: ref, ...d, _subject: `Raisin quote request ${ref}`, _replyto: d.email })
       });
       return r.ok;
     } catch (_) { return false; }
@@ -87,7 +87,7 @@
       ? `Thank you, ${d.name.split(' ')[0]}. We will reply within ${SITE.replyTime}. Need it faster? Send it on WhatsApp too.`
       : `One last step: send it to us on WhatsApp or by email, and we'll reply within ${SITE.replyTime}.`;
     byId('qWa').href = waUrl(body);
-    byId('qMail').href = mailUrl(`Banana leaf quote request ${ref} — ${d.company}`, body);
+    byId('qMail').href = mailUrl(`Raisin quote request ${ref} — ${d.company}`, body);
     byId('qCopy').onclick = () => navigator.clipboard.writeText(body)
       .then(() => toast('Request details copied'), () => toast('Could not copy — please use WhatsApp or email'));
     keepCardInView();
@@ -101,9 +101,9 @@
   byId('qReview').addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (b) go(+b.dataset.go, true); });
   byId('qNew').addEventListener('click', () => { reset(); go(0, true); });
 
-  // quote.html?cut=whole|sheets|rounds (links on the Banana Leaves page) preselects the leaf cut
-  const cut = new URLSearchParams(location.search).get('cut');
-  const preset = [...form.querySelectorAll('[data-cut]')].find(i => i.dataset.cut === cut);
+  // quote.html?product=golden|green|black|malayar (links on the product pages) preselects the product
+  const prod = new URLSearchParams(location.search).get('product');
+  const preset = [...form.querySelectorAll('[data-product]')].find(i => i.dataset.product === prod);
   if (preset) preset.checked = preset.defaultChecked = true;
 
   // quote.html?sample=1 ("Request a Sample" on the product pages) ticks "Sample first"
