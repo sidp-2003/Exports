@@ -7,8 +7,8 @@ const SITE = {
   brand: 'Ocean Empire',
   whatsapp: '910000000000',            // full international number, digits only (no +, spaces or dashes)
   phone: '+91 00000 00000',
-  email: 'quotes@example.com',
-  address: 'Your office address, City, Country',
+  email: 'export@oceanempire.in',
+  address: 'Pune, Maharashtra, India',
   hours: 'Mon–Sat, 9:00–19:00',
   replyTime: 'one business day',
   // Facts shown on the pages: ['Label', 'Value', 'optional note']. Leave the value '' until it is confirmed:

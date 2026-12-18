@@ -106,6 +106,12 @@
   const preset = [...form.querySelectorAll('[data-cut]')].find(i => i.dataset.cut === cut);
   if (preset) preset.checked = preset.defaultChecked = true;
 
+  // quote.html?sample=1 ("Request a Sample" on the product pages) ticks "Sample first"
+  if (new URLSearchParams(location.search).get('sample') === '1') {
+    const s = form.querySelector('input[name="services"][value="Sample first"]');
+    if (s) s.checked = s.defaultChecked = true;
+  }
+
   form.addEventListener('submit', async e => {
     e.preventDefault();
     if (cur < LAST) { if (stepValid(cur)) go(cur + 1, true); return; }   // Enter key moves to the next step

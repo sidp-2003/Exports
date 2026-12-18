@@ -23,22 +23,22 @@ const ICONS={
  route:'<circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 18H15a3.5 3.5 0 000-7H9a3.5 3.5 0 010-7h6.5"/>'
 };
 const CARDS=[
- ['whs','Whole<br>Leaves','Full banana leaves with the midrib, cleaned, graded and bundled for kitchens, events and wholesale markets.'],
- ['prj','Cut<br>Sheets','Leaves trimmed to the size you ask for, ready for serving, lining trays and wrapping food.'],
- ['dom','Quality<br>Checks','Sorted by hand for colour, size, tears and spots before anything is packed for your order.'],
- ['doc','Export<br>Documents','Commercial invoice, packing list and the plant health papers your destination country asks for.'],
- ['air','Air<br>Freight','The quickest way to move a fresh leaf, for shorter transit and smaller, more frequent orders.'],
- ['sea','Sea<br>Freight','Temperature-controlled containers for larger volumes, on routes where the transit time suits.']
+ ['dom','Golden<br>Raisins','Golden-coloured dried grapes with a naturally sweet taste, for dry fruit distribution, bakery and confectionery.'],
+ ['chk','Green<br>Raisins','Green to light-green raisins in different shapes and sizes, for wholesalers and retail markets.'],
+ ['eye','Black<br>Raisins','Dark-coloured raisins with a rich, sweet flavour, for snacks, bakery and food processing.'],
+ ['prj','Malayar<br>Raisins','Commercial raisin varieties for bulk trading, bakery, confectionery and food applications.'],
+ ['whs','Bulk<br>Packaging','5, 10 and 12.5 kg bulk cartons with food-grade inner liners, customised carton markings and buyer-specific labelling.'],
+ ['sea','Sea & Air<br>Freight','Sea freight, air freight, LCL and FCL shipments, arranged with our logistics partners.']
 ];
 const RELS=[
- ['dom','Checked<br>before<br>packing','Leaves are sorted before they go in the carton, so damaged ones are left out of your order.'],
- ['route','Updates<br>at each<br>step','We tell you when your order is cut, packed, cleared and on its way to you.'],
+ ['dom','Checked<br>before<br>shipment','Size and grade verification, moisture analysis and pre-shipment inspection.'],
+ ['route','Updates<br>at each<br>step','Communication throughout the commercial transaction, from quotation to shipment.'],
  ['head','One<br>person<br>to call','Speak to the people handling your order on WhatsApp, by phone or by email.']
 ];
 const FEATS=[
- [-1,0,'usr','One point of<br>contact','The same team takes your order, packs it and arranges the shipment.'],
- [1,0,'dom','Cut to your<br>size','Tell us the length and width you need and we will quote for that cut.'],
- [-1,344,'doc','Papers<br>prepared','We confirm the documents your destination needs before the leaves are cut.'],
- [1,344,'usd','Itemised<br>pricing','Leaves, packing and freight are listed separately, on an FOB or CIF basis.'],
- [0,678,'clock','Cut close to<br>dispatch','Fresh leaves do not wait well, so cutting is planned around your flight or sailing date.']
+ [-1,0,'usr','Transparent<br>communication','Clear quotations, accurate product information and responsible commercial commitments.'],
+ [1,0,'dom','Graded to<br>your spec','Classification according to buyer-approved requirements.'],
+ [-1,344,'doc','Export<br>coordination','Documentation assistance and shipment coordination for your destination.'],
+ [1,344,'usd','FOB, CFR<br>or CIF','Commercial quotations can be discussed under applicable Incoterms, including FOB, CFR and CIF.'],
+ [0,678,'chk','Samples and<br>trial orders','Samples, commercial trial orders and long-term bulk supply.']
 ];

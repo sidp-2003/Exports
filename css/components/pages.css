@@ -25,6 +25,70 @@
 .cut p{color:var(--mute);line-height:1.6;font-size:15.5px;margin-bottom:14px}
 .cut a{margin-top:auto}
 
+/* core values: two columns of outlined cards, icon then title then text */
+.values-h{margin-bottom:clamp(28px,4vw,48px)}
+.values{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2vw,24px)}
+.value{display:flex;flex-direction:column;align-items:flex-start;border:1px solid var(--line);border-radius:20px;padding:clamp(22px,2.6vw,30px) clamp(20px,2.4vw,28px)}
+.value svg{width:28px;height:28px;flex:none;color:var(--ink);margin-bottom:22px}
+.value h3{font-size:clamp(20px,2vw,24px);font-weight:600;line-height:1.2;color:var(--ink);margin-bottom:12px}
+.value .num{font:700 13px Oxanium,sans-serif;letter-spacing:.12em;color:var(--grey);margin-bottom:18px}
+.value .text-link{margin-top:auto;padding-top:18px}
+.crumb{margin-bottom:28px;font-size:15px}
+.tbl.spec table{min-width:0}
+.tbl.spec th[scope=row]{font-weight:500;color:var(--ink);width:45%}
+.value p{font-size:clamp(15.5px,1.4vw,18px);line-height:1.55;color:var(--mute)}
+@media(max-width:640px){.values{grid-template-columns:1fr}}
+
+/* founder's message signature */
+.sign{margin-top:32px;padding-top:20px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:2px;font-size:15.5px;color:var(--mute);line-height:1.5}
+.sign strong{font-size:20px;font-weight:600;font-style:normal;color:var(--ink);margin-bottom:4px}
+
+/* supply chain: one panel, icon tile on the left, arrows between steps */
+.chain{list-style:none;border:1px solid var(--line);border-radius:24px;padding:clamp(20px,2.6vw,32px);background:rgba(255,255,255,.35)}
+.chain li{display:grid;grid-template-columns:64px 1fr;column-gap:clamp(16px,2vw,26px);align-items:center}
+.chain li+li{margin-top:44px}
+.chain .tile{position:relative;width:64px;height:64px;border-radius:16px;background:var(--ink);color:#fff;display:grid;place-items:center}
+.chain li:not(:last-child) .tile::after{content:"\2193";position:absolute;left:50%;top:100%;transform:translateX(-50%);margin-top:10px;font-size:15px;line-height:1;color:var(--mute)}
+.chain h3{font-size:clamp(18px,1.8vw,22px);font-weight:600;line-height:1.25;color:var(--ink);margin-bottom:4px}
+.chain p{font-size:clamp(15px,1.3vw,17px);line-height:1.5;color:var(--mute)}
+@media(max-width:560px){.chain li{grid-template-columns:52px 1fr}.chain .tile{width:52px;height:52px;border-radius:14px}.chain li+li{margin-top:38px}}
+
+/* packaging: bulleted options and carton photo cards */
+.prose .ticks{list-style:none;margin:14px 0 18px;display:grid;gap:8px}
+.prose .ticks li{position:relative;padding-left:22px;font-size:17px;line-height:1.6;color:#4a4a55}
+.prose .ticks li::before{content:"";position:absolute;left:2px;top:.62em;width:8px;height:8px;border-radius:2px;background:var(--accent)}
+.cartons{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.4vw,16px);margin-top:32px}
+.cartons li{border:1px solid var(--line);border-radius:18px;padding:clamp(12px,1.6vw,18px) clamp(12px,1.6vw,18px) clamp(14px,1.8vw,20px);background:rgba(255,255,255,.35)}
+.cartons svg{display:block;width:100%;height:auto;margin-bottom:10px}
+.cartons strong{display:block;font-size:clamp(16px,1.6vw,19px);font-weight:600;color:var(--ink)}
+.cartons span{display:block;margin-top:2px;font-size:clamp(13px,1.2vw,15px);color:var(--mute)}
+
+/* sourcing & quality: on-page links, sticky section headings, quality check grid */
+.jump{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
+.jump a{display:inline-flex;align-items:center;gap:10px;padding:10px 16px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.35);color:var(--ink);font:500 14px Inter,sans-serif;text-decoration:none;transition:border-color .2s,background .2s}
+.jump a:hover{border-color:var(--ink);background:rgba(255,255,255,.6)}
+.jump b{font:700 12px Oxanium,sans-serif;letter-spacing:.08em;color:var(--grey)}
+section[id]{scroll-margin-top:60px}
+.stick{position:sticky;top:96px}
+.checks{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0 22px}
+.checks li{display:flex;align-items:flex-start;gap:10px;padding:14px 14px 14px 12px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.35);font-size:15px;line-height:1.4;color:var(--ink)}
+.checks svg{flex:none;margin-top:1px;padding:3px;width:22px;height:22px;border-radius:6px;background:var(--accent);color:#fff}
+@media(max-width:1100px){.checks{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:880px){.stick{position:static}}
+@media(max-width:420px){.checks{grid-template-columns:1fr}}
+
+/* certifications: registration cards, full-width document grid */
+.regs{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.6vw,20px);margin-top:clamp(36px,4.5vw,56px)}
+.regs li{display:flex;flex-direction:column;align-items:flex-start;padding:clamp(20px,2.2vw,28px);border:1px solid var(--line);border-radius:20px;background:rgba(255,255,255,.35)}
+.regs svg{color:var(--ink);margin-bottom:22px}
+.regs strong{font:700 clamp(22px,2.2vw,28px)/1 Oxanium,sans-serif;letter-spacing:.04em;color:var(--ink)}
+.regs span{margin-top:10px;font-size:15px;line-height:1.5;color:var(--mute)}
+.checks-wide{margin:clamp(32px,4vw,48px) 0 0;gap:12px}
+.checks-wide li{font-size:16px;padding:16px 16px 16px 14px;align-items:center}
+.note{margin-top:28px;font-size:16px;line-height:1.6;color:var(--mute)}
+@media(max-width:960px){.regs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:420px){.regs{grid-template-columns:1fr}}
+
 /* label/value facts, filled from js/config.js */
 .facts>div{display:grid;grid-template-columns:200px 1fr;gap:6px 24px;padding:18px 0;border-bottom:1px solid var(--line);line-height:1.55}
 .facts>div:first-child{border-top:1px solid var(--line)}
@@ -49,6 +113,8 @@
 
 .band .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:end}
 .band .acts{margin-top:0;justify-content:flex-end}
+.band-close .h2{font-size:clamp(26px,3.2vw,44px);line-height:1.05;max-width:22ch}
+.band-close .lead{margin-top:20px}
 .steps.four{grid-template-columns:repeat(4,1fr)}
 .s-paper .step::before{background-color:var(--paper)}
 .s-paper .step:first-child::before{background:var(--accent)}
